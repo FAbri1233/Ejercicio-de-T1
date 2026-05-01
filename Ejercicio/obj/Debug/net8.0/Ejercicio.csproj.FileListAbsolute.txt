@@ -1,0 +1,5 @@
+D:\T1 ejercicio\Ejercicio\Ejercicio\obj\Debug\net8.0\Ejercicio.GeneratedMSBuildEditorConfig.editorconfig
+D:\T1 ejercicio\Ejercicio\Ejercicio\obj\Debug\net8.0\Ejercicio.AssemblyInfoInputs.cache
+D:\T1 ejercicio\Ejercicio\Ejercicio\obj\Debug\net8.0\Ejercicio.AssemblyInfo.cs
+D:\T1 ejercicio\Ejercicio\Ejercicio\obj\Debug\net8.0\Ejercicio.csproj.CoreCompileInputs.cache
+D:\T1 ejercicio\Ejercicio\Ejercicio\obj\Debug\net8.0\Ejercicio.sourcelink.json
